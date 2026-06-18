@@ -1,0 +1,7 @@
+body{font-family:Inter, Arial, sans-serif;margin:0;padding:0}
+.app-container{padding:16px}
+.nav{background:#0b63ff;color:white;padding:8px}
+.nav a{color:white;margin-right:8px}
+.table{width:100%;border-collapse:collapse}
+.table th,.table td{border:1px solid #ddd;padding:8px}
+.button{padding:6px 10px;border-radius:4px;background:#0b63ff;color:#fff;border:none}
